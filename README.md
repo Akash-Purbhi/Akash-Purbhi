@@ -46,4 +46,4 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-Purbhi&layout=compact&hide_border=true&theme=tokyonight&hide=jupyter%20notebook" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:009688,100:4B32C3&height=60&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:009688,100:4B32C3&height=80&section=footer" width="100%" />
