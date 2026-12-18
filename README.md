@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B32C3,100:009688&height=140&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B32C3,100:009688&height=120&section=header" width="100%" />
 
 <h1 align="center">Hey, I'm Akash 👋</h1>
 
@@ -42,8 +42,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Akash-Purbhi&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-Purbhi&layout=compact&hide_border=true&theme=tokyonight" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Akash-Purbhi&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-Purbhi&layout=compact&hide_border=true&theme=tokyonight&hide=jupyter%20notebook" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:009688,100:4B32C3&height=80&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:009688,100:4B32C3&height=60&section=footer" width="100%" />
